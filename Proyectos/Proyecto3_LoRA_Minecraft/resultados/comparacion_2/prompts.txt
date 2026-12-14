@@ -1,0 +1,9 @@
+Comparación 2: tres prompts nuevos (no están en el dataset)
+
+1. 1_aldea: minecraft game art, a village at sunset with wooden houses
+2. 2_cueva: minecraft game art, a dark cave with glowing lava
+3. 3_templo: minecraft game art, a desert temple at night under the stars
+
+Ajustes: pasos=30, guidance=7.5
+A = Stable Diffusion 1.5 sin tocar
+B = Stable Diffusion 1.5 + LoRA v2 (rank 8, 200 pasos, 18 imágenes)

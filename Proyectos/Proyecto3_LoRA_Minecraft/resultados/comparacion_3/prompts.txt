@@ -1,0 +1,11 @@
+Comparación 3: prompts tomados tal cual del dataset (captions de metadata.jsonl)
+
+1. 1_taiga (imagen mc14.jpg): minecraft game art, a taiga landscape of dark spruce trees on a hillside with orange and green grass, a blue lake at the bottom left, sunny sky
+2. 2_cueva (imagen mc12.jpg): minecraft game art, a lush cave with hanging vines and glowing orange berries on the ceiling, a small pond and a mossy stone floor, dim warm light
+3. 3_jungla (imagen mc11.jpg): minecraft game art, first person view inside a dense jungle with a tall brown tree trunk, hanging green vines and lush grass, soft green light
+4. 4_montana_nevada (imagen mc04.jpg): minecraft game art, a snowy mountain with dark spruce trees and white snow block steps seen from a low angle, bright sky
+
+Ajustes: pasos=30, guidance=7.5
+A = Stable Diffusion 1.5 sin tocar
+B = Stable Diffusion 1.5 + LoRA v2 (rank 8, 200 pasos, 18 imágenes)
+Nota: como los prompts salen del dataset, esta prueba mide qué tanto reproduce lo aprendido, no qué tanto generaliza.

@@ -1,0 +1,7 @@
+raw/*
+!raw/indice.csv
+.claude/
+dataset.zip
+modelo_lora/
+__pycache__/
+modelo_base/
