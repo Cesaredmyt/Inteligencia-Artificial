@@ -1,0 +1,8 @@
+tensorflow
+numpy
+matplotlib
+scikit-learn
+scikit-image
+opencv-python
+jupyter
+tf-keras==2.21.*
