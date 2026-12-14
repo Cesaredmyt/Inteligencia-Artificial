@@ -1,0 +1,6 @@
+tensorflow
+tf-keras
+scikit-learn
+scikit-image
+matplotlib
+opencv-python<5
